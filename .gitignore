@@ -18,9 +18,6 @@ secrets.toml
 .vscode/
 .idea/
 
-# Jupyter Notebook 체크포인트
-.ipynb_checkpoints/
-
 # Streamlit 로컬 설정 (자동 생성)
 .streamlit/
 
