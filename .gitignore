@@ -1,0 +1,28 @@
+# Python 캐시 및 컴파일 파일
+__pycache__/
+*.py[cod]
+
+# 가상환경
+.venv/
+
+# 환경변수 / 시크릿
+.env
+.env.*
+*.env
+secrets.toml
+
+# macOS 시스템 파일
+.DS_Store
+
+# IDE / 에디터 설정
+.vscode/
+.idea/
+
+# Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# Streamlit 로컬 설정 (자동 생성)
+.streamlit/
+
+# 로그 파일
+*.log
